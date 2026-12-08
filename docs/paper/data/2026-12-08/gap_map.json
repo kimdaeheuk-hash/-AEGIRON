@@ -1,0 +1,1022 @@
+{
+ "generated_at": "2026-12-08T05:39:04.112955+00:00",
+ "pathogen_count": 27,
+ "gap_count": 10,
+ "gap_pathogens": [
+  "마버그",
+  "라싸열",
+  "크리미안콩고출혈열",
+  "중증열성혈소판감소증후군(SFTS)",
+  "리프트밸리열",
+  "한타바이러스",
+  "니파",
+  "메르스",
+  "지카",
+  "베네수엘라말뇌염"
+ ],
+ "gap_rule_ko": "백신·치료제·FDA 승인 세 칸이 모두 '없음' 또는 '임상 중'이면 대응제 공백(판정 안 함 칸이 하나라도 있으면 공백으로 세지 않는다)",
+ "trials_age_hours": 0.0,
+ "sources": {
+  "vaccine": "WHO 사전적격 백신 목록(주간 스냅숏) → 없으면 ClinicalTrials.gov 백신 연구",
+  "therapeutic": "ClinicalTrials.gov 치료제(항바이러스·항체·항생제·항독소) 연구, 하루 1회",
+  "fda": "openFDA 라벨 적응증 검색(백신·치료제 섞임), 주간 스냅숏",
+  "diagnostic": "손으로 든 표 — 출처 있는 항목만(2026-11-23 확인)",
+  "domestic": "식약처 자료 미연결 — 전부 판정 안 함",
+  "registry": "WHO 2024 병원체 우선순위 체계 — 2차 문헌 기반(원문 표 미대조)"
+ },
+ "rows": [
+  {
+   "key": "ebola",
+   "ko": "에볼라",
+   "en": "Ebola",
+   "family": "Filoviridae",
+   "basis": "who2024_secondary",
+   "basis_ko": "WHO 2024 우선 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "approved",
+     "label": "WHO 사전적격",
+     "products": [
+      "Ebola Zaire (rVSV∆G-ZEBOV-GP, live attenuated)"
+     ]
+    },
+    "therapeutic": {
+     "status": "clinical",
+     "label": "2상",
+     "studies": 8,
+     "phase_rank": 3
+    },
+    "fda": {
+     "status": "approved",
+     "label": "승인 제품 2종",
+     "products": [
+      "Ebanga"
+     ]
+    },
+    "diagnostic": {
+     "status": "approved",
+     "label": "FDA De Novo 신속항원검사(OraQuick Ebola, 2019)",
+     "source": "https://www.fda.gov/emergency-preparedness-and-response/medical-countermeasure-mcm-issues/ebola",
+     "checked": "2026-11-23"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "marburg",
+   "ko": "마버그",
+   "en": "Marburg",
+   "family": "Filoviridae",
+   "basis": "who2024_secondary",
+   "basis_ko": "WHO 2024 우선 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "clinical",
+     "label": "2상",
+     "studies": 10,
+     "phase_rank": 3
+    },
+    "therapeutic": {
+     "status": "none",
+     "label": "등록 연구 없음"
+    },
+    "fda": {
+     "status": "none",
+     "label": "FDA 라벨에 이 적응증 없음"
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": true
+  },
+  {
+   "key": "lassa",
+   "ko": "라싸열",
+   "en": "Lassa fever",
+   "family": "Arenaviridae",
+   "basis": "who2024_secondary",
+   "basis_ko": "WHO 2024 우선 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "clinical",
+     "label": "2상",
+     "studies": 4,
+     "phase_rank": 3
+    },
+    "therapeutic": {
+     "status": "clinical",
+     "label": "2상",
+     "studies": 1,
+     "phase_rank": 3
+    },
+    "fda": {
+     "status": "none",
+     "label": "FDA 라벨에 이 적응증 없음"
+    },
+    "diagnostic": {
+     "status": "clinical",
+     "label": "검증된 고감도 신속진단 없음(2024 문헌) — 실험실 분자검사만",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11085978",
+     "checked": "2026-11-23"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": true
+  },
+  {
+   "key": "cchf",
+   "ko": "크리미안콩고출혈열",
+   "en": "Crimean-Congo haemorrhagic fever",
+   "family": "Nairoviridae",
+   "basis": "who2024_secondary",
+   "basis_ko": "WHO 2024 우선 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "clinical",
+     "label": "1상",
+     "studies": 3,
+     "phase_rank": 2
+    },
+    "therapeutic": {
+     "status": "none",
+     "label": "등록 연구 없음"
+    },
+    "fda": {
+     "status": "none",
+     "label": "FDA 라벨에 이 적응증 없음"
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": true
+  },
+  {
+   "key": "sfts",
+   "ko": "중증열성혈소판감소증후군(SFTS)",
+   "en": "SFTS",
+   "family": "Phenuiviridae",
+   "basis": "who2024_secondary",
+   "basis_ko": "WHO 2024 우선 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "clinical",
+     "label": "임상 단계 미표기",
+     "studies": 1,
+     "phase_rank": 0
+    },
+    "therapeutic": {
+     "status": "none",
+     "label": "등록 연구 없음"
+    },
+    "fda": {
+     "status": "none",
+     "label": "FDA 라벨에 이 적응증 없음"
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": true
+  },
+  {
+   "key": "rvf",
+   "ko": "리프트밸리열",
+   "en": "Rift Valley fever",
+   "family": "Phenuiviridae",
+   "basis": "who2024_prototype",
+   "basis_ko": "WHO 2024 원형 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "clinical",
+     "label": "2상",
+     "studies": 8,
+     "phase_rank": 3
+    },
+    "therapeutic": {
+     "status": "none",
+     "label": "등록 연구 없음"
+    },
+    "fda": {
+     "status": "none",
+     "label": "FDA 라벨에 이 적응증 없음"
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": true
+  },
+  {
+   "key": "hanta",
+   "ko": "한타바이러스",
+   "en": "Hantavirus",
+   "family": "Hantaviridae",
+   "basis": "who2024_secondary_conflict",
+   "basis_ko": "WHO 2024 — 2차 문헌 간 등급·포함 여부 불일치(원문 대조 필요)",
+   "cells": {
+    "vaccine": {
+     "status": "clinical",
+     "label": "2상",
+     "studies": 6,
+     "phase_rank": 3
+    },
+    "therapeutic": {
+     "status": "clinical",
+     "label": "임상 단계 미표기",
+     "studies": 1,
+     "phase_rank": 0
+    },
+    "fda": {
+     "status": "none",
+     "label": "FDA 라벨에 이 적응증 없음"
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": true
+  },
+  {
+   "key": "nipah",
+   "ko": "니파",
+   "en": "Nipah",
+   "family": "Paramyxoviridae",
+   "basis": "who2024_secondary",
+   "basis_ko": "WHO 2024 우선 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "clinical",
+     "label": "3상",
+     "studies": 6,
+     "phase_rank": 5
+    },
+    "therapeutic": {
+     "status": "clinical",
+     "label": "임상 단계 미표기",
+     "studies": 1,
+     "phase_rank": 0
+    },
+    "fda": {
+     "status": "none",
+     "label": "FDA 라벨에 이 적응증 없음"
+    },
+    "diagnostic": {
+     "status": "clinical",
+     "label": "검증된 고감도 신속진단 없음(2024 문헌) — 실험실 분자검사만",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11085978",
+     "checked": "2026-11-23"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": true
+  },
+  {
+   "key": "flu_pandemic",
+   "ko": "범유행 인플루엔자 A(H1–3·H5–7·H10)",
+   "en": "Pandemic influenza A",
+   "family": "Orthomyxoviridae",
+   "basis": "who2024_secondary",
+   "basis_ko": "WHO 2024 우선 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "approved",
+     "label": "WHO 사전적격",
+     "products": [
+      "Influenza, Pandemic (H1N1)",
+      "Influenza, Pandemic (H5N1)"
+     ]
+    },
+    "therapeutic": {
+     "status": "clinical",
+     "label": "2상",
+     "studies": 1,
+     "phase_rank": 3
+    },
+    "fda": {
+     "status": "none",
+     "label": "FDA 라벨에 이 적응증 없음"
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "mers",
+   "ko": "메르스",
+   "en": "MERS",
+   "family": "Coronaviridae",
+   "basis": "who2024_family",
+   "basis_ko": "WHO 2024 우선 계열(코로나바이러스과) — 개별 병원체 지정은 원문 미대조",
+   "cells": {
+    "vaccine": {
+     "status": "clinical",
+     "label": "2상",
+     "studies": 6,
+     "phase_rank": 3
+    },
+    "therapeutic": {
+     "status": "clinical",
+     "label": "1상",
+     "studies": 1,
+     "phase_rank": 2
+    },
+    "fda": {
+     "status": "none",
+     "label": "FDA 라벨에 이 적응증 없음"
+    },
+    "diagnostic": {
+     "status": "clinical",
+     "label": "검증된 고감도 신속진단 없음(2024 문헌) — 실험실 분자검사만",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11085978",
+     "checked": "2026-11-23"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": true
+  },
+  {
+   "key": "sars2",
+   "ko": "SARS-CoV-2",
+   "en": "SARS-CoV-2",
+   "family": "Coronaviridae",
+   "basis": "who2024_family",
+   "basis_ko": "WHO 2024 우선 계열(코로나바이러스과) — 개별 병원체 지정은 원문 미대조",
+   "cells": {
+    "vaccine": {
+     "status": "approved",
+     "label": "WHO 사전적격",
+     "products": [
+      "Covid-19"
+     ]
+    },
+    "therapeutic": {
+     "status": "approved",
+     "label": "시판 후 연구(4상(시판 후))",
+     "studies": 224
+    },
+    "fda": {
+     "status": "approved",
+     "label": "승인 제품 20종",
+     "products": [
+      "Tofidence",
+      "pemgarda",
+      "TOFIDENCE"
+     ]
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "mpox",
+   "ko": "엠폭스",
+   "en": "Mpox",
+   "family": "Poxviridae",
+   "basis": "who2024_secondary",
+   "basis_ko": "WHO 2024 우선 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "approved",
+     "label": "WHO 사전적격",
+     "products": [
+      "Smallpox and Mpox vaccine (Live Modified Vaccinia Virus Ankara)"
+     ]
+    },
+    "therapeutic": {
+     "status": "clinical",
+     "label": "3상",
+     "studies": 2,
+     "phase_rank": 5
+    },
+    "fda": {
+     "status": "none",
+     "label": "FDA 라벨에 이 적응증 없음"
+    },
+    "diagnostic": {
+     "status": "approved",
+     "label": "FDA 510(k) 비두창 오르토폭스바이러스 PCR(CDC, 2018·2022)",
+     "source": "https://www.fda.gov/medical-devices/emergency-situations-medical-devices/monkeypox-mpox-and-medical-devices",
+     "checked": "2026-11-23"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "smallpox",
+   "ko": "두창",
+   "en": "Smallpox",
+   "family": "Poxviridae",
+   "basis": "who2024_secondary",
+   "basis_ko": "WHO 2024 우선 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "approved",
+     "label": "WHO 사전적격",
+     "products": [
+      "Smallpox and Mpox vaccine (Live Modified Vaccinia Virus Ankara)"
+     ]
+    },
+    "therapeutic": {
+     "status": "approved",
+     "label": "시판 후 연구(4상(시판 후))",
+     "studies": 4
+    },
+    "fda": {
+     "status": "approved",
+     "label": "승인 제품 7종",
+     "products": [
+      "Tembexa",
+      "Biological Complex I",
+      "TPOXX"
+     ]
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "yellow_fever",
+   "ko": "황열",
+   "en": "Yellow fever",
+   "family": "Flaviviridae",
+   "basis": "who2024_secondary",
+   "basis_ko": "WHO 2024 우선 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "approved",
+     "label": "WHO 사전적격",
+     "products": [
+      "Yellow Fever"
+     ]
+    },
+    "therapeutic": {
+     "status": "approved",
+     "label": "시판 후 연구(4상(시판 후))",
+     "studies": 2
+    },
+    "fda": {
+     "status": "approved",
+     "label": "승인 제품 1종",
+     "products": []
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "dengue",
+   "ko": "뎅기",
+   "en": "Dengue",
+   "family": "Flaviviridae",
+   "basis": "aegiron_existing",
+   "basis_ko": "아이기론 기존 감시(WHO 2024 원문 포함 여부 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "approved",
+     "label": "WHO 사전적격",
+     "products": [
+      "Dengue Tetravalent (live, attenuated)"
+     ]
+    },
+    "therapeutic": {
+     "status": "clinical",
+     "label": "3상",
+     "studies": 11,
+     "phase_rank": 5
+    },
+    "fda": {
+     "status": "approved",
+     "label": "승인 제품 1종",
+     "products": []
+    },
+    "diagnostic": {
+     "status": "approved",
+     "label": "FDA 510(k) NS1 ELISA(InBios DENV Detect, K181473)",
+     "source": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K181473.pdf",
+     "checked": "2026-11-23"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "zika",
+   "ko": "지카",
+   "en": "Zika",
+   "family": "Flaviviridae",
+   "basis": "who2024_secondary_conflict",
+   "basis_ko": "WHO 2024 — 2차 문헌 간 등급·포함 여부 불일치(원문 대조 필요)",
+   "cells": {
+    "vaccine": {
+     "status": "clinical",
+     "label": "2상",
+     "studies": 24,
+     "phase_rank": 3
+    },
+    "therapeutic": {
+     "status": "clinical",
+     "label": "1상",
+     "studies": 1,
+     "phase_rank": 2
+    },
+    "fda": {
+     "status": "none",
+     "label": "FDA 라벨에 이 적응증 없음"
+    },
+    "diagnostic": {
+     "status": "approved",
+     "label": "FDA 허가 IgM 검사(DPP Zika IgM 2020, ADVIA Centaur Zika 2019)",
+     "source": "https://www.fda.gov/emergency-preparedness-and-response/medical-countermeasure-mcm-issues/zika-virus",
+     "checked": "2026-11-23"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": true
+  },
+  {
+   "key": "chikungunya",
+   "ko": "치쿤구니야",
+   "en": "Chikungunya",
+   "family": "Togaviridae",
+   "basis": "who2024_secondary",
+   "basis_ko": "WHO 2024 우선 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "approved",
+     "label": "시판 후 연구(4상(시판 후))",
+     "studies": 31
+    },
+    "therapeutic": {
+     "status": "clinical",
+     "label": "1상",
+     "studies": 3,
+     "phase_rank": 2
+    },
+    "fda": {
+     "status": "none",
+     "label": "FDA 라벨에 이 적응증 없음"
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "veev",
+   "ko": "베네수엘라말뇌염",
+   "en": "Venezuelan equine encephalitis",
+   "family": "Togaviridae",
+   "basis": "who2024_secondary",
+   "basis_ko": "WHO 2024 우선 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "clinical",
+     "label": "1상",
+     "studies": 2,
+     "phase_rank": 2
+    },
+    "therapeutic": {
+     "status": "none",
+     "label": "등록 연구 없음"
+    },
+    "fda": {
+     "status": "none",
+     "label": "FDA 라벨에 이 적응증 없음"
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": true
+  },
+  {
+   "key": "enterovirus",
+   "ko": "엔테로바이러스(EV-D68·EV-A71)",
+   "en": "Enterovirus",
+   "family": "Picornaviridae",
+   "basis": "who2024_secondary_conflict",
+   "basis_ko": "WHO 2024 — 2차 문헌 간 등급·포함 여부 불일치(원문 대조 필요)",
+   "cells": {
+    "vaccine": {
+     "status": "approved",
+     "label": "시판 후 연구(4상(시판 후))",
+     "studies": 313
+    },
+    "therapeutic": {
+     "status": "clinical",
+     "label": "3상",
+     "studies": 11,
+     "phase_rank": 5
+    },
+    "fda": {
+     "status": "none",
+     "label": "FDA 라벨에 이 적응증 없음"
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "plague",
+   "ko": "페스트",
+   "en": "Plague",
+   "family": "세균",
+   "basis": "who2024_secondary",
+   "basis_ko": "WHO 2024 우선 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "clinical",
+     "label": "2상",
+     "studies": 8,
+     "phase_rank": 3
+    },
+    "therapeutic": {
+     "status": "clinical",
+     "label": "1상",
+     "studies": 1,
+     "phase_rank": 2
+    },
+    "fda": {
+     "status": "approved",
+     "label": "승인 제품 1520종",
+     "products": [
+      "doxycycline",
+      "DOXYCYCLINE",
+      "DOXYCYCLINE HYCLATE"
+     ]
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "cholera",
+   "ko": "콜레라",
+   "en": "Cholera",
+   "family": "세균",
+   "basis": "who2024_secondary",
+   "basis_ko": "WHO 2024 우선 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "approved",
+     "label": "WHO 사전적격",
+     "products": [
+      "cholera: inactivated oral"
+     ]
+    },
+    "therapeutic": {
+     "status": "clinical",
+     "label": "2상",
+     "studies": 2,
+     "phase_rank": 3
+    },
+    "fda": {
+     "status": "approved",
+     "label": "승인 제품 850종",
+     "products": [
+      "Tetracycline Hydrochloride",
+      "doxycycline",
+      "DOXYCYCLINE"
+     ]
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "shigella",
+   "ko": "이질(S. dysenteriae 1형)",
+   "en": "Shigella",
+   "family": "세균",
+   "basis": "who2024_secondary",
+   "basis_ko": "WHO 2024 우선 병원체 — 2차 문헌 확인(원문 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "clinical",
+     "label": "3상",
+     "studies": 42,
+     "phase_rank": 5
+    },
+    "therapeutic": {
+     "status": "clinical",
+     "label": "2상",
+     "studies": 2,
+     "phase_rank": 3
+    },
+    "fda": {
+     "status": "approved",
+     "label": "승인 제품 1699종",
+     "products": [
+      "Tetracycline Hydrochloride",
+      "doxycycline",
+      "DOXYCYCLINE"
+     ]
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "klebsiella",
+   "ko": "폐렴막대균",
+   "en": "Klebsiella pneumoniae",
+   "family": "세균",
+   "basis": "who2024_secondary_conflict",
+   "basis_ko": "WHO 2024 — 2차 문헌 간 등급·포함 여부 불일치(원문 대조 필요)",
+   "cells": {
+    "vaccine": {
+     "status": "clinical",
+     "label": "2상",
+     "studies": 2,
+     "phase_rank": 3
+    },
+    "therapeutic": {
+     "status": "approved",
+     "label": "시판 후 연구(4상(시판 후))",
+     "studies": 8
+    },
+    "fda": {
+     "status": "approved",
+     "label": "승인 제품 1929종",
+     "products": [
+      "Cefepime",
+      "Cephalexin",
+      "MOXIFLOXACIN HYDROCHLORIDE"
+     ]
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "salmonella_nts",
+   "ko": "비장티푸스 살모넬라",
+   "en": "Non-typhoidal Salmonella",
+   "family": "세균",
+   "basis": "who2024_secondary_conflict",
+   "basis_ko": "WHO 2024 — 2차 문헌 간 등급·포함 여부 불일치(원문 대조 필요)",
+   "cells": {
+    "vaccine": {
+     "status": "approved",
+     "label": "시판 후 연구(4상(시판 후))",
+     "studies": 52
+    },
+    "therapeutic": {
+     "status": "approved",
+     "label": "시판 후 연구(4상(시판 후))",
+     "studies": 1
+    },
+    "fda": {
+     "status": "approved",
+     "label": "승인 제품 550종",
+     "products": [
+      "AMPICILLIN",
+      "Ampicillin",
+      "ciprofloxacin"
+     ]
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "anthrax",
+   "ko": "탄저",
+   "en": "Anthrax",
+   "family": "세균",
+   "basis": "aegiron_existing",
+   "basis_ko": "아이기론 기존 감시(WHO 2024 원문 포함 여부 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "approved",
+     "label": "시판 후 연구(4상(시판 후))",
+     "studies": 31
+    },
+    "therapeutic": {
+     "status": "clinical",
+     "label": "3상",
+     "studies": 9,
+     "phase_rank": 5
+    },
+    "fda": {
+     "status": "approved",
+     "label": "승인 제품 1646종",
+     "products": [
+      "Tetracycline Hydrochloride",
+      "doxycycline",
+      "DOXYCYCLINE"
+     ]
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "tularemia",
+   "ko": "야토병",
+   "en": "Tularemia",
+   "family": "세균",
+   "basis": "aegiron_existing",
+   "basis_ko": "아이기론 기존 감시(WHO 2024 원문 포함 여부 미대조)",
+   "cells": {
+    "vaccine": {
+     "status": "clinical",
+     "label": "2상",
+     "studies": 2,
+     "phase_rank": 3
+    },
+    "therapeutic": {
+     "status": "none",
+     "label": "등록 연구 없음"
+    },
+    "fda": {
+     "status": "approved",
+     "label": "승인 제품 835종",
+     "products": [
+      "Tetracycline Hydrochloride",
+      "doxycycline",
+      "DOXYCYCLINE"
+     ]
+    },
+    "diagnostic": {
+     "status": "undetermined",
+     "label": "출처 확인 전"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  },
+  {
+   "key": "pathogen_x",
+   "ko": "병원체 X(미지)",
+   "en": "Pathogen X",
+   "family": "—",
+   "basis": "who2024_placeholder",
+   "basis_ko": "WHO 2024 '병원체 X' — 아직 모르는 위협의 자리",
+   "cells": {
+    "vaccine": {
+     "status": "unsearchable",
+     "label": "정의상 검색 불가 — 아직 이름이 없는 병원체"
+    },
+    "therapeutic": {
+     "status": "unsearchable",
+     "label": "정의상 검색 불가 — 아직 이름이 없는 병원체"
+    },
+    "fda": {
+     "status": "unsearchable",
+     "label": "정의상 검색 불가 — 아직 이름이 없는 병원체"
+    },
+    "diagnostic": {
+     "status": "unsearchable",
+     "label": "정의상 검색 불가 — 아직 이름이 없는 병원체"
+    },
+    "domestic": {
+     "status": "undetermined",
+     "label": "식약처 자료 미연결"
+    }
+   },
+   "countermeasure_gap": false
+  }
+ ]
+}

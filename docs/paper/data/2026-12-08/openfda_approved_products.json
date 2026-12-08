@@ -1,0 +1,255 @@
+{
+ "source": "openFDA drug/label (미국 FDA 라벨 적응증 검색)",
+ "source_url": "https://api.fda.gov/drug/label.json",
+ "snapshot_date": "2026-12-08",
+ "by_threat": {
+  "Anthrax": {
+   "product_count": 1646,
+   "examples": [
+    "Tetracycline Hydrochloride",
+    "doxycycline",
+    "DOXYCYCLINE",
+    "DOXYCYCLINE HYCLATE",
+    "Doxycycline Monohydrate"
+   ],
+   "terms": [
+    "anthrax"
+   ]
+  },
+  "Ebola": {
+   "product_count": 2,
+   "examples": [
+    "Ebanga"
+   ],
+   "terms": [
+    "ebola",
+    "zaire ebolavirus"
+   ]
+  },
+  "Plague": {
+   "product_count": 1520,
+   "examples": [
+    "doxycycline",
+    "DOXYCYCLINE",
+    "DOXYCYCLINE HYCLATE",
+    "Doxycycline Monohydrate",
+    "MOXIFLOXACIN HYDROCHLORIDE"
+   ],
+   "terms": [
+    "plague",
+    "yersinia pestis"
+   ]
+  },
+  "Tularemia": {
+   "product_count": 835,
+   "examples": [
+    "Tetracycline Hydrochloride",
+    "doxycycline",
+    "DOXYCYCLINE",
+    "DOXYCYCLINE HYCLATE",
+    "Doxycycline Monohydrate"
+   ],
+   "terms": [
+    "tularemia",
+    "francisella tularensis"
+   ]
+  },
+  "H5N1": {
+   "product_count": 0,
+   "examples": [],
+   "terms": [
+    "influenza a virus h5n1",
+    "h5n1",
+    "pandemic influenza"
+   ]
+  },
+  "Dengue": {
+   "product_count": 1,
+   "examples": [],
+   "terms": [
+    "dengue"
+   ]
+  },
+  "MERS": {
+   "product_count": 0,
+   "examples": [],
+   "terms": [
+    "middle east respiratory syndrome",
+    "mers-cov"
+   ]
+  },
+  "Marburg": {
+   "product_count": 0,
+   "examples": [],
+   "terms": [
+    "marburg"
+   ]
+  },
+  "Lassa": {
+   "product_count": 0,
+   "examples": [],
+   "terms": [
+    "lassa"
+   ]
+  },
+  "CCHF": {
+   "product_count": 0,
+   "examples": [],
+   "terms": [
+    "crimean-congo"
+   ]
+  },
+  "SFTS": {
+   "product_count": 0,
+   "examples": [],
+   "terms": [
+    "severe fever with thrombocytopenia"
+   ]
+  },
+  "Rift Valley fever": {
+   "product_count": 0,
+   "examples": [],
+   "terms": [
+    "rift valley"
+   ]
+  },
+  "Hantavirus": {
+   "product_count": 0,
+   "examples": [],
+   "terms": [
+    "hantavirus"
+   ]
+  },
+  "Nipah": {
+   "product_count": 0,
+   "examples": [],
+   "terms": [
+    "nipah"
+   ]
+  },
+  "COVID-19": {
+   "product_count": 20,
+   "examples": [
+    "Tofidence",
+    "pemgarda",
+    "TOFIDENCE",
+    "R Cos",
+    "ACTEMRA"
+   ],
+   "terms": [
+    "covid-19"
+   ]
+  },
+  "Mpox": {
+   "product_count": 0,
+   "examples": [],
+   "terms": [
+    "mpox",
+    "monkeypox"
+   ]
+  },
+  "Smallpox": {
+   "product_count": 7,
+   "examples": [
+    "Tembexa",
+    "Biological Complex I",
+    "TPOXX"
+   ],
+   "terms": [
+    "smallpox"
+   ]
+  },
+  "Yellow fever": {
+   "product_count": 1,
+   "examples": [],
+   "terms": [
+    "yellow fever"
+   ]
+  },
+  "Zika": {
+   "product_count": 0,
+   "examples": [],
+   "terms": [
+    "zika"
+   ]
+  },
+  "Chikungunya": {
+   "product_count": 0,
+   "examples": [],
+   "terms": [
+    "chikungunya"
+   ]
+  },
+  "VEEV": {
+   "product_count": 0,
+   "examples": [],
+   "terms": [
+    "venezuelan equine encephalitis"
+   ]
+  },
+  "Enterovirus": {
+   "product_count": 0,
+   "examples": [],
+   "terms": [
+    "enterovirus"
+   ]
+  },
+  "Cholera": {
+   "product_count": 850,
+   "examples": [
+    "Tetracycline Hydrochloride",
+    "doxycycline",
+    "DOXYCYCLINE",
+    "DOXYCYCLINE HYCLATE",
+    "Doxycycline Monohydrate"
+   ],
+   "terms": [
+    "cholera"
+   ]
+  },
+  "Shigella": {
+   "product_count": 1699,
+   "examples": [
+    "Tetracycline Hydrochloride",
+    "doxycycline",
+    "DOXYCYCLINE",
+    "DOXYCYCLINE HYCLATE",
+    "Doxycycline Monohydrate"
+   ],
+   "terms": [
+    "shigella"
+   ]
+  },
+  "Klebsiella": {
+   "product_count": 1929,
+   "examples": [
+    "Cefepime",
+    "Cephalexin",
+    "MOXIFLOXACIN HYDROCHLORIDE",
+    "Ceftriaxone Sodium"
+   ],
+   "terms": [
+    "klebsiella pneumoniae"
+   ]
+  },
+  "Salmonella": {
+   "product_count": 550,
+   "examples": [
+    "AMPICILLIN",
+    "Ampicillin",
+    "ciprofloxacin",
+    "Ciprofloxacin"
+   ],
+   "terms": [
+    "salmonella"
+   ]
+  }
+ },
+ "threat_count": 26,
+ "lookup_failed": [],
+ "limits": [
+  "미국 FDA 허가다. 한국에서 쓸 수 있다는 뜻이 아니다 — 국내 허가는 식약처 자료가 필요하고 아직 못 본다.",
+  "허가가 있다는 것이지 물량이 있다는 뜻이 아니다. 생산량·재고·수출통제는 이 자료에 없다.",
+  "적응증 낱말 검색이라, 라벨 표현이 다르면 안 걸린다. 없다고 승인 제품이 없는 것은 아니다."
+ ]
+}
