@@ -1,0 +1,612 @@
+{
+ "by_pathogen": {
+  "ebola": {
+   "vaccine": {
+    "available": true,
+    "query": "Ebola",
+    "study_count": 79,
+    "studies_examined": 79,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 9,
+    "example_title": "BRAVO is a Phased Outbreak-response Study in the DRC Evaluating ERVEBO® Vaccination in ~20,000 Frontline Workers During the 2026 BDV Outbreak, Step A Assesses Real-world Effectiveness, Safety, and Impact on Severe Disease and Mortality, While Generating Evidence for Future BDV Vaccination Strategies",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "therapeutic": {
+    "available": true,
+    "query": "Ebola",
+    "study_count": 8,
+    "studies_examined": 8,
+    "furthest_phase": 3,
+    "furthest_phase_ko": "2상",
+    "completed_late_phase": 0,
+    "example_title": "Putative Investigational Therapeutics in the Treatment of Patients With Known Ebola Infection",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "marburg": {
+   "therapeutic": {
+    "available": true,
+    "query": "Marburg",
+    "study_count": 0,
+    "furthest_phase": null,
+    "furthest_phase_ko": null,
+    "note": "등록된 연구가 없다. 개발이 없다는 뜻이 아니라 이 등록부에 없다는 뜻이다 — 군사·기밀 프로그램은 등재되지 않는다."
+   },
+   "vaccine": {
+    "available": true,
+    "query": "Marburg",
+    "study_count": 10,
+    "studies_examined": 10,
+    "furthest_phase": 3,
+    "furthest_phase_ko": "2상",
+    "completed_late_phase": 0,
+    "example_title": "A Trial to Evaluate Safety, Tolerability, and Immune Responses of an Investigational Monovalent Chimpanzee Adenoviral Vectored Marburg Virus Vaccine in Healthy Adults",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "lassa": {
+   "vaccine": {
+    "available": true,
+    "query": "Lassa Fever",
+    "study_count": 4,
+    "studies_examined": 4,
+    "furthest_phase": 3,
+    "furthest_phase_ko": "2상",
+    "completed_late_phase": 0,
+    "example_title": "A Lassa Fever Vaccine Trial in Adults and Children Residing in West Africa",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "therapeutic": {
+    "available": true,
+    "query": "Lassa Fever",
+    "study_count": 1,
+    "studies_examined": 1,
+    "furthest_phase": 3,
+    "furthest_phase_ko": "2상",
+    "completed_late_phase": 0,
+    "example_title": "LAssa Fever Adjunct Treatment With DEXamethasone",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "cchf": {
+   "therapeutic": {
+    "available": true,
+    "query": "Crimean-Congo Hemorrhagic Fever",
+    "study_count": 0,
+    "furthest_phase": null,
+    "furthest_phase_ko": null,
+    "note": "등록된 연구가 없다. 개발이 없다는 뜻이 아니라 이 등록부에 없다는 뜻이다 — 군사·기밀 프로그램은 등재되지 않는다."
+   },
+   "vaccine": {
+    "available": true,
+    "query": "Crimean-Congo Hemorrhagic Fever",
+    "study_count": 3,
+    "studies_examined": 3,
+    "furthest_phase": 2,
+    "furthest_phase_ko": "1상",
+    "completed_late_phase": 0,
+    "example_title": "Study to Evaluate Safety and Immunogenicity of DNA Vaccine N-pVAX1 Against Crimean Congo Hemorrhagic Fever",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "sfts": {
+   "vaccine": {
+    "available": true,
+    "query": "Severe Fever with Thrombocytopenia Syndrome",
+    "study_count": 1,
+    "studies_examined": 1,
+    "furthest_phase": null,
+    "furthest_phase_ko": "임상 단계 미표기",
+    "completed_late_phase": 0,
+    "example_title": null,
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "therapeutic": {
+    "available": true,
+    "query": "Severe Fever with Thrombocytopenia Syndrome",
+    "study_count": 0,
+    "furthest_phase": null,
+    "furthest_phase_ko": null,
+    "note": "등록된 연구가 없다. 개발이 없다는 뜻이 아니라 이 등록부에 없다는 뜻이다 — 군사·기밀 프로그램은 등재되지 않는다."
+   }
+  },
+  "rvf": {
+   "vaccine": {
+    "available": true,
+    "query": "Rift Valley Fever",
+    "study_count": 8,
+    "studies_examined": 8,
+    "furthest_phase": 3,
+    "furthest_phase_ko": "2상",
+    "completed_late_phase": 0,
+    "example_title": "Safety and Immunogenicity Study of Rift Valley Fever Vaccine",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "therapeutic": {
+    "available": true,
+    "query": "Rift Valley Fever",
+    "study_count": 0,
+    "furthest_phase": null,
+    "furthest_phase_ko": null,
+    "note": "등록된 연구가 없다. 개발이 없다는 뜻이 아니라 이 등록부에 없다는 뜻이다 — 군사·기밀 프로그램은 등재되지 않는다."
+   }
+  },
+  "hanta": {
+   "vaccine": {
+    "available": true,
+    "query": "Hantavirus",
+    "study_count": 6,
+    "studies_examined": 6,
+    "furthest_phase": 3,
+    "furthest_phase_ko": "2상",
+    "completed_late_phase": 0,
+    "example_title": "Phase 2a Immunogenicity Study of Hantaan/Puumala Virus DNA Vaccine for Prevention of Hemorrhagic Fever",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "therapeutic": {
+    "available": true,
+    "query": "Hantavirus",
+    "study_count": 1,
+    "studies_examined": 1,
+    "furthest_phase": null,
+    "furthest_phase_ko": "임상 단계 미표기",
+    "completed_late_phase": 0,
+    "example_title": null,
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "nipah": {
+   "vaccine": {
+    "available": true,
+    "query": "Nipah Virus",
+    "study_count": 6,
+    "studies_examined": 6,
+    "furthest_phase": 5,
+    "furthest_phase_ko": "3상",
+    "completed_late_phase": 1,
+    "example_title": "Phase 3 Pivotal Trial of NanoFlu™ in Older Adults",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "therapeutic": {
+    "available": true,
+    "query": "Nipah Virus",
+    "study_count": 1,
+    "studies_examined": 1,
+    "furthest_phase": null,
+    "furthest_phase_ko": "임상 단계 미표기",
+    "completed_late_phase": 0,
+    "example_title": null,
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "flu_pandemic": {
+   "therapeutic": {
+    "available": true,
+    "query": "Avian Influenza",
+    "study_count": 1,
+    "studies_examined": 1,
+    "furthest_phase": 3,
+    "furthest_phase_ko": "2상",
+    "completed_late_phase": 0,
+    "example_title": "High-Dose Versus Standard-Dose Oseltamivir to Treat Severe Influenza and Avian Influenza",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "vaccine": {
+    "available": true,
+    "query": "Avian Influenza",
+    "study_count": 180,
+    "studies_examined": 100,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 11,
+    "example_title": "Durability and Impact of the Seasonal Influenza Vaccine on H5 Induced B Cell Response",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "mers": {
+   "therapeutic": {
+    "available": true,
+    "query": "MERS-CoV",
+    "study_count": 1,
+    "studies_examined": 1,
+    "furthest_phase": 2,
+    "furthest_phase_ko": "1상",
+    "completed_late_phase": 0,
+    "example_title": "A Safety, Tolerability, Pharmacokinetics and Immunogenicity Trial of Co-administered MERS-CoV Antibodies REGN3048 and REGN3051",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "vaccine": {
+    "available": true,
+    "query": "MERS-CoV",
+    "study_count": 6,
+    "studies_examined": 6,
+    "furthest_phase": 3,
+    "furthest_phase_ko": "2상",
+    "completed_late_phase": 0,
+    "example_title": "Evaluate the Safety, Tolerability and Immunogenicity Study of GLS-5300 in Healthy Volunteers",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "mpox": {
+   "vaccine": {
+    "available": true,
+    "query": "Mpox",
+    "study_count": 25,
+    "studies_examined": 25,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 4,
+    "example_title": "Smallpox Vaccine for Mpox Post-Exposure Prophylaxis: A Cluster RCT",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "therapeutic": {
+    "available": true,
+    "query": "Mpox",
+    "study_count": 2,
+    "studies_examined": 2,
+    "furthest_phase": 5,
+    "furthest_phase_ko": "3상",
+    "completed_late_phase": 0,
+    "example_title": "Assessment of the Efficacy and Safety of Tecovirimat in Patients With Monkeypox Virus Disease",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "sars2": {
+   "therapeutic": {
+    "available": true,
+    "query": "COVID-19",
+    "study_count": 224,
+    "studies_examined": 100,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 24,
+    "example_title": "Medicine-induced Cardiac Hemodialysis on COVID-19",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "vaccine": {
+    "available": true,
+    "query": "COVID-19",
+    "study_count": 876,
+    "studies_examined": 100,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 20,
+    "example_title": "National Cohort Study of Effectiveness and Safety of SARS-CoV-2/COVID-19 Vaccines (ENFORCE)",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "smallpox": {
+   "therapeutic": {
+    "available": true,
+    "query": "Smallpox",
+    "study_count": 4,
+    "studies_examined": 4,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 2,
+    "example_title": "Safety, Tolerability and PK of TPOXX in Adults Weighing More Than 120 KG",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "vaccine": {
+    "available": true,
+    "query": "Smallpox",
+    "study_count": 64,
+    "studies_examined": 64,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 11,
+    "example_title": "Smallpox Vaccine for Mpox Post-Exposure Prophylaxis: A Cluster RCT",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "yellow_fever": {
+   "therapeutic": {
+    "available": true,
+    "query": "Yellow Fever",
+    "study_count": 2,
+    "studies_examined": 2,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 0,
+    "example_title": "Antibiotics and Vaccine Immune Responses Study",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "vaccine": {
+    "available": true,
+    "query": "Yellow Fever",
+    "study_count": 52,
+    "studies_examined": 52,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 16,
+    "example_title": "Non- Inferiority Fractional-doses Trial for Yellow Fever Vaccine",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "zika": {
+   "vaccine": {
+    "available": true,
+    "query": "Zika",
+    "study_count": 24,
+    "studies_examined": 24,
+    "furthest_phase": 3,
+    "furthest_phase_ko": "2상",
+    "completed_late_phase": 0,
+    "example_title": "A Study of Zika Vaccine mRNA-1893 in Adult Participants Living in Endemic and Non-Endemic Flavivirus Areas",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "therapeutic": {
+    "available": true,
+    "query": "Zika",
+    "study_count": 1,
+    "studies_examined": 1,
+    "furthest_phase": 2,
+    "furthest_phase_ko": "1상",
+    "completed_late_phase": 0,
+    "example_title": "Safety and Tolerability of an Antibody Against Zika Virus (Tyzivumab) in Humans",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "dengue": {
+   "vaccine": {
+    "available": true,
+    "query": "Dengue",
+    "study_count": 134,
+    "studies_examined": 100,
+    "furthest_phase": 5,
+    "furthest_phase_ko": "3상",
+    "completed_late_phase": 15,
+    "example_title": "A Study to Evaluate V181 Dengue Vaccine in Healthy Participants 2 to 17 Years of Age (V181-005/MOBILIZE-1)",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "therapeutic": {
+    "available": true,
+    "query": "Dengue",
+    "study_count": 11,
+    "studies_examined": 11,
+    "furthest_phase": 5,
+    "furthest_phase_ko": "3상",
+    "completed_late_phase": 1,
+    "example_title": "A Study of CP-COV03 Compared With Placebo in Participants With Dengue (Part 1) and Dengue-like Illness (Part 2)",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "chikungunya": {
+   "vaccine": {
+    "available": true,
+    "query": "Chikungunya",
+    "study_count": 31,
+    "studies_examined": 31,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 5,
+    "example_title": "Real-world Effectiveness, Safety & Immunogenicity of Chikungunya Vaccination: Ambispective Study in Reunion & French Guiana",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "therapeutic": {
+    "available": true,
+    "query": "Chikungunya",
+    "study_count": 3,
+    "studies_examined": 3,
+    "furthest_phase": 2,
+    "furthest_phase_ko": "1상",
+    "completed_late_phase": 0,
+    "example_title": "Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of mRNA-1944 in Healthy Adults",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "veev": {
+   "vaccine": {
+    "available": true,
+    "query": "Venezuelan Equine Encephalitis",
+    "study_count": 2,
+    "studies_examined": 2,
+    "furthest_phase": 2,
+    "furthest_phase_ko": "1상",
+    "completed_late_phase": 0,
+    "example_title": "Study of a DNA-based Venezuelan Equine Encephalitis Virus DNA Vaccine Administered by Electroporation in Healthy Volunteers",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "therapeutic": {
+    "available": true,
+    "query": "Venezuelan Equine Encephalitis",
+    "study_count": 0,
+    "furthest_phase": null,
+    "furthest_phase_ko": null,
+    "note": "등록된 연구가 없다. 개발이 없다는 뜻이 아니라 이 등록부에 없다는 뜻이다 — 군사·기밀 프로그램은 등재되지 않는다."
+   }
+  },
+  "plague": {
+   "vaccine": {
+    "available": true,
+    "query": "Plague",
+    "study_count": 8,
+    "studies_examined": 8,
+    "furthest_phase": 3,
+    "furthest_phase_ko": "2상",
+    "completed_late_phase": 0,
+    "example_title": "Immunogenicity, Safety, and Tolerability of rF1V-1018 Vaccine in Adults 18 to 55 Years of Age",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "therapeutic": {
+    "available": true,
+    "query": "Plague",
+    "study_count": 1,
+    "studies_examined": 1,
+    "furthest_phase": 2,
+    "furthest_phase_ko": "1상",
+    "completed_late_phase": 0,
+    "example_title": "Ph1, Randomized, Double-Blind and Controlled, Dose Escalation and Expansion Study to Assess the Safety and Pharmacokinetics of JST-010 in Healthy Adults",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "enterovirus": {
+   "therapeutic": {
+    "available": true,
+    "query": "Enterovirus",
+    "study_count": 11,
+    "studies_examined": 11,
+    "furthest_phase": 5,
+    "furthest_phase_ko": "3상",
+    "completed_late_phase": 5,
+    "example_title": "Sofosbuvir Plus Ribavirin Administered for Either 12 or 24 Weeks in Treatment-Naive and Treatment-Experienced Egyptian Adults With Chronic Genotype 4 Hepatitis C Virus (HCV) Infection",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "vaccine": {
+    "available": true,
+    "query": "Enterovirus",
+    "study_count": 313,
+    "studies_examined": 100,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 60,
+    "example_title": "Safety of Two Doses of Avaxim® 80U Pediatric (Inactivated Hepatitis A Vaccine) in Toddlers, Children and Adolescents",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "cholera": {
+   "vaccine": {
+    "available": true,
+    "query": "Cholera",
+    "study_count": 53,
+    "studies_examined": 53,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 16,
+    "example_title": "CVD 38000: Study of Responses to Vaccination With Typhoid and/or Cholera",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "therapeutic": {
+    "available": true,
+    "query": "Cholera",
+    "study_count": 2,
+    "studies_examined": 2,
+    "furthest_phase": 3,
+    "furthest_phase_ko": "2상",
+    "completed_late_phase": 0,
+    "example_title": "Cholera Anti-Secretory Treatment Trial",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "shigella": {
+   "therapeutic": {
+    "available": true,
+    "query": "Shigella",
+    "study_count": 2,
+    "studies_examined": 2,
+    "furthest_phase": 3,
+    "furthest_phase_ko": "2상",
+    "completed_late_phase": 0,
+    "example_title": "Therapeutic Induction of Endogenous Antibiotics",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "vaccine": {
+    "available": true,
+    "query": "Shigella",
+    "study_count": 42,
+    "studies_examined": 42,
+    "furthest_phase": 5,
+    "furthest_phase_ko": "3상",
+    "completed_late_phase": 1,
+    "example_title": "Clinical Trial of the S. Flexneri-S. Sonnei Bivalent Conjugate Vaccine",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "klebsiella": {
+   "vaccine": {
+    "available": true,
+    "query": "Klebsiella pneumoniae",
+    "study_count": 2,
+    "studies_examined": 2,
+    "furthest_phase": 3,
+    "furthest_phase_ko": "2상",
+    "completed_late_phase": 0,
+    "example_title": "Safety and Immunogenicity of a Klebsiella Pneumoniae Tetravalent Bioconjugate Vaccine (Kleb4V)",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "therapeutic": {
+    "available": true,
+    "query": "Klebsiella pneumoniae",
+    "study_count": 8,
+    "studies_examined": 8,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 1,
+    "example_title": "Antibiotics for Klebsiella Liver Abscess Study",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "salmonella_nts": {
+   "therapeutic": {
+    "available": true,
+    "query": "Salmonella Infections",
+    "study_count": 1,
+    "studies_examined": 1,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 0,
+    "example_title": "Typhoid Conjugate Vaccine Introduction in Madagascar (TyMA): Evaluation of the Real-World Effectiveness of the Vi-CRM197 Typhoid Conjugate Vaccine in Madagascar",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "vaccine": {
+    "available": true,
+    "query": "Salmonella Infections",
+    "study_count": 52,
+    "studies_examined": 52,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 11,
+    "example_title": "Evaluation of the Vi Polysaccharide Vaccine Against Typhoid Fever",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "tularemia": {
+   "therapeutic": {
+    "available": true,
+    "query": "Tularemia",
+    "study_count": 0,
+    "furthest_phase": null,
+    "furthest_phase_ko": null,
+    "note": "등록된 연구가 없다. 개발이 없다는 뜻이 아니라 이 등록부에 없다는 뜻이다 — 군사·기밀 프로그램은 등재되지 않는다."
+   },
+   "vaccine": {
+    "available": true,
+    "query": "Tularemia",
+    "study_count": 2,
+    "studies_examined": 2,
+    "furthest_phase": 3,
+    "furthest_phase_ko": "2상",
+    "completed_late_phase": 0,
+    "example_title": "Phase II Tularemia Vaccine Comparison",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  },
+  "anthrax": {
+   "vaccine": {
+    "available": true,
+    "query": "Anthrax",
+    "study_count": 31,
+    "studies_examined": 31,
+    "furthest_phase": 6,
+    "furthest_phase_ko": "4상(시판 후)",
+    "completed_late_phase": 5,
+    "example_title": "Assessment of the Immunogenicity and Safety of a Dose-Sparing BioThrax® AVA Schedule",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   },
+   "therapeutic": {
+    "available": true,
+    "query": "Anthrax",
+    "study_count": 9,
+    "studies_examined": 9,
+    "furthest_phase": 5,
+    "furthest_phase_ko": "3상",
+    "completed_late_phase": 1,
+    "example_title": "An Open-label, Nonrandomized Study to Evaluate the Safety and Immunogenicity of Raxibacumab With Reinjection",
+    "source": "ClinicalTrials.gov API v2 (미국 NIH)"
+   }
+  }
+ },
+ "fetched": 52,
+ "fetched_at": "2026-12-08T05:39:04.109968+00:00"
+}
