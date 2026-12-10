@@ -1,11 +1,6 @@
 import type { Metadata } from 'next';
-import { Card } from '@astryxdesign/core/Card';
-import { Link } from '@astryxdesign/core/Link';
-import { Table, proportional } from '@astryxdesign/core/Table';
-import type { TableColumn } from '@astryxdesign/core/Table';
-import { Heading, Text } from '@astryxdesign/core/Text';
-import { VStack } from '@astryxdesign/core/VStack';
-import { AstryxProvider } from '@/components/AstryxProvider';
+import { Card, Heading, Link, Surface, Table, Text, VStack, proportional } from '@/components/ui';
+import type { TableColumn } from '@/components/ui';
 import { getDictionary, isLocale, type Locale } from '@/i18n';
 import { getPolarTrend, type PolarTrendRow } from '@/lib/polarTrend';
 import { pageMetadata } from '@/lib/meta';
@@ -45,8 +40,7 @@ export default async function PolarPage(props: { params: Promise<{ locale: strin
   ];
 
   return (
-    // 사이트가 밝은 배경이라 light — 기본값(dark)이면 제목이 배경에 묻힌다.
-    <AstryxProvider mode="light">
+        <Surface mode="light">
       <VStack as="main" hAlign="center" paddingInline={4} paddingBlock={8} width="100%">
         <VStack gap={6} maxWidth={1200} width="100%">
           <VStack gap={2}>
@@ -94,6 +88,6 @@ export default async function PolarPage(props: { params: Promise<{ locale: strin
           </Card>
         </VStack>
       </VStack>
-    </AstryxProvider>
+    </Surface>
   );
 }

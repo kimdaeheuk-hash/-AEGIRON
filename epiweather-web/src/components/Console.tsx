@@ -1,11 +1,5 @@
-import { Card } from '@astryxdesign/core/Card';
-import { HStack } from '@astryxdesign/core/HStack';
-import { Link } from '@astryxdesign/core/Link';
-import { Table, proportional } from '@astryxdesign/core/Table';
-import type { TableColumn } from '@astryxdesign/core/Table';
-import { Heading, Text } from '@astryxdesign/core/Text';
-import { VStack } from '@astryxdesign/core/VStack';
-import { AstryxProvider } from '@/components/AstryxProvider';
+import { Card, HStack, Heading, Link, Surface, Table, Text, VStack, proportional } from '@/components/ui';
+import type { TableColumn } from '@/components/ui';
 import HeimdallPanel from '@/components/stages/HeimdallPanel';
 import ValhallaPanel from '@/components/stages/ValhallaPanel';
 import { getDictionary, localePath, type Locale } from '@/i18n';
@@ -141,7 +135,7 @@ export default function Console({
   );
 
   return (
-    <AstryxProvider mode="dark">
+    <Surface mode="dark">
       <VStack as="main" hAlign="center" paddingInline={4} paddingBlock={6} width="100%">
         <VStack gap={6} maxWidth={1200} width="100%">
           <HStack gap={3} vAlign="center" wrap="wrap">
@@ -357,6 +351,6 @@ export default function Console({
           <Text type="supporting">{dict.footer.disclaimer}</Text>
         </VStack>
       </VStack>
-    </AstryxProvider>
+    </Surface>
   );
 }

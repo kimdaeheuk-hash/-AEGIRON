@@ -1,0 +1,157 @@
+/*
+ * 홈 · /polar · 운영 화면이 쓰는 최소 화면 부품 (components/ui.tsx).
+ * 2026-12 Astryx 를 걷어내며 같은 모양을 이 파일로 옮겼다. 색은 surface 의 light/dark 로만 갈린다.
+ */
+
+.surface {
+  --ui-text: #14171c;
+  --ui-text-2: #555e6b;
+  --ui-accent: #14171c;
+  --ui-card: #ffffff;
+  --ui-line: rgba(20, 23, 28, 0.1);
+  --ui-token: rgba(20, 23, 28, 0.06);
+  --ui-link: inherit;
+  color: var(--ui-text);
+  font-family: var(--kr);
+  line-height: 1.5;
+}
+.surface[data-mode='dark'] {
+  --ui-text: #f2f4f7;
+  --ui-text-2: #a3abb7;
+  --ui-accent: #f2f4f7;
+  --ui-card: rgba(255, 255, 255, 0.045);
+  --ui-line: rgba(255, 255, 255, 0.12);
+  --ui-token: rgba(255, 255, 255, 0.08);
+}
+
+.stack {
+  display: flex;
+  min-width: 0;
+}
+.v {
+  flex-direction: column;
+}
+.h {
+  flex-direction: row;
+}
+
+.card {
+  background: var(--ui-card);
+  border: 1px solid var(--ui-line);
+  border-radius: 12px;
+  min-width: 0;
+}
+
+/* ── 글자 ── */
+.h1,
+.h2,
+.h3,
+.h4 {
+  color: var(--ui-text);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+.h1 {
+  font-size: 26px;
+}
+.h2 {
+  font-size: 20px;
+}
+.h3 {
+  font-size: 17px;
+}
+.h4 {
+  font-size: 15px;
+}
+
+.text {
+  font-size: 15px;
+  color: var(--ui-text);
+}
+.large {
+  font-size: 17px;
+  font-weight: 500;
+}
+.supporting {
+  font-size: 13px;
+  color: var(--ui-text-2);
+}
+.label {
+  font-size: 14px;
+  font-weight: 500;
+}
+.c-secondary {
+  color: var(--ui-text-2);
+}
+.c-accent {
+  color: var(--ui-accent);
+}
+.c-inherit {
+  color: inherit;
+}
+.w-semibold {
+  font-weight: 600;
+}
+
+.link {
+  color: var(--ui-text);
+  text-decoration: none;
+}
+.link:hover {
+  text-decoration: underline;
+}
+
+.token {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--ui-token);
+  font-size: 12px;
+  color: var(--ui-text);
+}
+
+/* ── 목록 · 표 ── */
+.list {
+  list-style: none;
+}
+.list > li {
+  padding: 6px 0;
+}
+.dividers > li + li {
+  border-top: 1px solid var(--ui-line);
+}
+/* 카드 안쪽 여백(16px)까지 구분선을 늘린다 — Astryx 의 edge="bleed" 와 같은 모양 */
+.bleed {
+  margin-inline: -16px;
+}
+.bleed > li {
+  padding-inline: 16px;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.table th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--ui-text-2);
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--ui-line);
+}
+.table td {
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--ui-line);
+  color: var(--ui-text);
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.table tr:last-child td {
+  border-bottom: 0;
+}
