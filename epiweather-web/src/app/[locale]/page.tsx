@@ -1,11 +1,4 @@
-import { Card } from '@astryxdesign/core/Card';
-import { HStack } from '@astryxdesign/core/HStack';
-import { Link } from '@astryxdesign/core/Link';
-import { List, ListItem } from '@astryxdesign/core/List';
-import { Heading, Text } from '@astryxdesign/core/Text';
-import { Token } from '@astryxdesign/core/Token';
-import { VStack } from '@astryxdesign/core/VStack';
-import { AstryxProvider } from '@/components/AstryxProvider';
+import { Card, HStack, Heading, Link, List, ListItem, Surface, Text, Token, VStack } from '@/components/ui';
 import { dashboardHref, getDictionary, isLocale, localePath, type Locale } from '@/i18n';
 import type { StageDict } from '@/i18n/types';
 import { getSourceHealth } from '@/lib/status';
@@ -35,7 +28,7 @@ export default async function HomePage(props: { params: Promise<{ locale: string
   const [titleTop, titleBottom] = t.title.split('\n');
 
   return (
-    <AstryxProvider mode="light">
+    <Surface mode="light">
       <VStack as="main" hAlign="center" paddingInline={4} paddingBlock={8} width="100%">
         <VStack gap={8} maxWidth={1100} width="100%">
           {/* ── 머리말 ── */}
@@ -115,6 +108,6 @@ export default async function HomePage(props: { params: Promise<{ locale: string
           </Card>
         </VStack>
       </VStack>
-    </AstryxProvider>
+    </Surface>
   );
 }

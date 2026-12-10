@@ -14,7 +14,7 @@
 ## 구조
 
 - `epiweather-api/` — FastAPI + 매시 스케줄러 (Railway). `main.py` · `collector.py` · `db.py` · `algorithms/` · `tests/`
-- `epiweather-web/` — Next.js 16 · Astryx (Vercel). 홈 · `/polar` · `/dashboard`(세 고리 운영 화면) · 콘텐츠 페이지
+- `epiweather-web/` — Next.js 16 (Vercel). 홈 · `/polar` · `/dashboard`(세 고리 운영 화면) · 콘텐츠 페이지
 - `docs/` — 개편 계획, 소킹 일지
 
 ## 실행

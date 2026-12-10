@@ -10,7 +10,7 @@ description: 아이기론 로컬 개발 환경 — 백엔드(FastAPI)·웹(Next.
 | 폴더 | 무엇 | 비고 |
 |---|---|---|
 | `epiweather-api/` | FastAPI + 스케줄러 + 수집기 + 알고리즘(`algorithms/`) | Python 3.11, 프로덕션은 Railway |
-| `epiweather-web/` | Next.js 16.2 · React 19 · Astryx | Vercel(루트 디렉터리 `epiweather-web`) |
+| `epiweather-web/` | Next.js 16.2 · React 19 | Vercel(루트 디렉터리 `epiweather-web`) |
 | `docs/` | 소킹 일지, 개편 계획 | `docs/아이기론_개편계획_2026-11.md` |
 
 ## 백엔드
